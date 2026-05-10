@@ -126,6 +126,7 @@ export default function BmrScreen() {
                 style={styles.input}
                 keyboardType="numeric"
                 placeholder="เช่น 60"
+                placeholderTextColor="#A0AEC0"
                 value={weight}
                 onChangeText={setWeight}
               />
@@ -138,6 +139,7 @@ export default function BmrScreen() {
                 style={styles.input}
                 keyboardType="numeric"
                 placeholder="เช่น 170"
+                placeholderTextColor="#A0AEC0"
                 value={height}
                 onChangeText={setHeight}
               />
@@ -151,6 +153,7 @@ export default function BmrScreen() {
               style={styles.input}
               keyboardType="numeric"
               placeholder="เช่น 25"
+              placeholderTextColor="#A0AEC0"
               value={age}
               onChangeText={setAge}
             />
